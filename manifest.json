@@ -1,0 +1,18 @@
+{
+  "name": "Aether — 3D Weather Globe",
+  "short_name": "Aether Weather",
+  "description": "Hyper-realistic 3D global weather observatory with volumetric rain, snow accumulation, wind currents, and live telemetry.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#03060c",
+  "theme_color": "#03060c",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
